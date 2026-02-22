@@ -1,0 +1,89 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.header-content h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #2c5530;
+}
+
+.subtitle {
+  margin: 0.25rem 0 0;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.settings-btn {
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.settings-btn:hover {
+  background: #e0e0e0;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  color: #2c5530;
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+}
+
+.generate-btn {
+  background: #2c5530;
+  color: white;
+  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.generate-btn:hover:not(:disabled) {
+  background: #3a7340;
+}
+
+.generate-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #c0392b;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.lesson-preview {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #e8f5e9;
+  border-radius: 6px;
+}
+
+.preview-label {
+  margin: 0;
+  color: #2c5530;
+  font-weight: 500;
+}
